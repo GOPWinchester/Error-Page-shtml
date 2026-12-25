@@ -1,0 +1,6 @@
+{
+  "name": "استودیو صفحات خطای سی‌پنل",
+  "description": "مجموعه کامل ۳۰ صفحه خطای HTTP فارسی و تک‌فایل HTML با طراحی غروب بنفش و پشتیبانی کامل از متغیرهای SSI سی‌پنل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
